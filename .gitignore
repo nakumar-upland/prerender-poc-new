@@ -1,0 +1,3 @@
+node_modules/
+seccomp_profile.json
+renderer-ca.cer

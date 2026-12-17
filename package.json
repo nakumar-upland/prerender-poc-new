@@ -1,0 +1,16 @@
+{
+  "name": "browser-render-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^22 || ^24 || ^26"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/destinations.test.js"
+  },
+  "dependencies": {
+    "playwright": "1.66.0"
+  }
+}

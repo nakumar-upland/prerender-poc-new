@@ -1,0 +1,10 @@
+services:
+  renderer:
+    image: browser-render-api:corporate-local
+    build:
+      target: renderer-corporate
+      secrets:
+        - renderer_ca
+secrets:
+  renderer_ca:
+    file: ./renderer-ca.cer
